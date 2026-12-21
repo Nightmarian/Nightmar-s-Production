@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Разработка — Nightmar’s Production</title>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/navigation.css">
+  <script src="scripts/navigation.js" defer></script>
+
+  <style>
+    .dev-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .dev-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+
+    .dev-shot {
+      background: #ffffff;
+      color: #555555;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .dev-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin: 24px 0 48px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="vhs-overlay" aria-hidden="true">
+    <div class="vhs-scanlines"></div>
+    <div class="vhs-noise"></div>
+    <div class="vhs-tracking"></div>
+  </div>
+
+  <div class="vhs-rec" aria-hidden="true">
+    <span class="rec-dot"></span>
+    <span class="rec-text">REC</span>
+  </div>
+
+  <main class="hero">
+
+    <p class="eyebrow">Разработка</p>
+
+    <h1>RPG <span class="accent">Constructor</span></h1>
+
+    <p class="subtitle">
+      Конструктор 2D-RPG на Python. Проект развивается, а здесь будут
+      скриншоты, версии и новости разработки.
+    </p>
+
+    <div class="dev-section">
+
+      <div class="dev-gallery">
+        <div class="dev-shot">Скриншот скоро</div>
+        <div class="dev-shot">Скриншот скоро</div>
+        <div class="dev-shot">Скриншот скоро</div>
+        <div class="dev-shot">Скриншот скоро</div>
+      </div>
+
+      <div class="dev-actions">
+        <a
+          class="button"
+          href="https://github.com/Nightmarian/rpg-constructor-release/releases"
+          target="_blank"
+          rel="noopener"
+        >
+          СКАЧАТЬ
+        </a>
+
+        <a
+          class="button"
+          href="https://github.com/Nightmarian/rpg-constructor"
+          target="_blank"
+          rel="noopener"
+        >
+          ИСХОДНЫЙ КОД
+        </a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Nightmar’s Production © 2026</p>
+    <p class="muted">Секретная «Популярная военная база»</p>
+  </footer>
+
+</body>
+</html>

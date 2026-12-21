@@ -14,6 +14,10 @@ document.addEventListener("DOMContentLoaded", () => {
       url: "library.html"
     },
     {
+      title: "РАЗРАБОТКА",
+      url: "development.html"
+    },
+    {
       title: "ЧАТ NP",
       url: "chat.html"
     },
